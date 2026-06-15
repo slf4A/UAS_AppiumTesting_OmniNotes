@@ -21,7 +21,7 @@ public class NotesTest extends BaseTest {
     }
 
     // =========================
-    // CREATE NOTE
+    // T01
     // =========================
     @Test(priority = 1)
     public void createNote() throws Exception {
@@ -58,7 +58,7 @@ public class NotesTest extends BaseTest {
     }
 
     // =========================
-    // SEARCH NOTE
+    // T02
     // =========================
     @Test(priority = 2)
     public void searchNote() throws Exception {
@@ -102,7 +102,7 @@ public class NotesTest extends BaseTest {
     }
 
     // =========================
-    // EDIT NOTE
+    // T03
     // =========================
     @Test(priority = 3)
     public void editNote() throws Exception {
@@ -136,7 +136,7 @@ public class NotesTest extends BaseTest {
     }
 
     // =========================
-    // DELETE NOTE
+    // T04
     // =========================
     @Test(priority = 4)
     public void deleteNote() throws Exception {
